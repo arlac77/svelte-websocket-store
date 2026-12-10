@@ -37,6 +37,7 @@ jobs:
             - 26.12.1
             - 26.13.0
             - 26.13.1
+            - 26.15.0
       - name: remove lock
         run: rm package-lock.json
       - name: install playwright
