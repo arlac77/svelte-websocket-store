@@ -45,6 +45,7 @@ jobs:
             - 26.13.0
             - 26.13.1
             - 26.15.0
+            - 26.15.1
       - name: prepare CodeQL
         uses: github/codeql-action/init@v4.39.7
         with:
