@@ -45,7 +45,7 @@
     "@playwright/test": "^1.66.0",
     "@semantic-release/commit-analyzer": "^14.0.0",
     "@semantic-release/exec": "^8.0.1",
-    "@semantic-release/github": "^13.0.0",
+    "@semantic-release/github": "^13.0.2",
     "@semantic-release/release-notes-generator": "^15.0.1",
     "@sveltejs/vite-plugin-svelte": "^7.3.3",
     "ava": "^8.6.0",
@@ -57,7 +57,7 @@
     "semantic-release": "^26.0.3",
     "svelte": "^5.62.0",
     "svelte-common": "^6.19.80",
-    "vite": "^8.4.4",
+    "vite": "^8.4.5",
     "vite-plugin-compression2": "^2.5.3",
     "ws": "^8.22.0"
   },
